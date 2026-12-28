@@ -8,241 +8,10 @@
    "format": 1
   },
   {
-   "name": "requirements-collections.yml",
+   "name": "requirements-uv.txt",
    "ftype": "file",
    "chksum_type": "sha256",
-   "chksum_sha256": "318a141efa0e0953203db9c7df9730712f4d792ca5b7d2b033f3a56907339038",
-   "format": 1
-  },
-  {
-   "name": "vars",
-   "ftype": "dir",
-   "chksum_type": null,
-   "chksum_sha256": null,
-   "format": 1
-  },
-  {
-   "name": "vars/main.yml",
-   "ftype": "file",
-   "chksum_type": "sha256",
-   "chksum_sha256": "0100736c43ba1bdec71f7b2032580cfba9f20c638fbafa2a9d26b9bf83749f5f",
-   "format": 1
-  },
-  {
-   "name": "LICENSE.md",
-   "ftype": "file",
-   "chksum_type": "sha256",
-   "chksum_sha256": "d2e3cfac3557306d0855cca3b7c80405e484a6c6d27426dcc68683917a4110f5",
-   "format": 1
-  },
-  {
-   "name": "tasks",
-   "ftype": "dir",
-   "chksum_type": null,
-   "chksum_sha256": null,
-   "format": 1
-  },
-  {
-   "name": "tasks/tsig.yml",
-   "ftype": "file",
-   "chksum_type": "sha256",
-   "chksum_sha256": "a02d42fed079535d97b5f6559050c45f6d5945e7355bdfe845e29285db98d93a",
-   "format": 1
-  },
-  {
-   "name": "tasks/ipa-facts.yml",
-   "ftype": "file",
-   "chksum_type": "sha256",
-   "chksum_sha256": "1f7e02961192bb81f4a42a05d08d971fb96b5fc69175a9a6ea81a0a1ac56f669",
-   "format": 1
-  },
-  {
-   "name": "tasks/assert.yml",
-   "ftype": "file",
-   "chksum_type": "sha256",
-   "chksum_sha256": "0c11bebe135c361eac4f6cf715cc992a6056a5c665b496e27374a0eadc58e254",
-   "format": 1
-  },
-  {
-   "name": "tasks/cert-manager.yml",
-   "ftype": "file",
-   "chksum_type": "sha256",
-   "chksum_sha256": "e01f0bb5ce7c9750eb7894a15481bceb552324f137ba6c085bda7d924be532fe",
-   "format": 1
-  },
-  {
-   "name": "tasks/install-cmctl.yml",
-   "ftype": "file",
-   "chksum_type": "sha256",
-   "chksum_sha256": "f05941dc6ad4db37fd77aaaace606165444c729a187b1d9270d540273ce69650",
-   "format": 1
-  },
-  {
-   "name": "tasks/tsig-facts.yml",
-   "ftype": "file",
-   "chksum_type": "sha256",
-   "chksum_sha256": "4e171391cccd348948bdbbf8655db38e7ac1f1fd757ddf47a94dbd13f1cfc968",
-   "format": 1
-  },
-  {
-   "name": "tasks/idm.yml",
-   "ftype": "file",
-   "chksum_type": "sha256",
-   "chksum_sha256": "6e52112adc3d781378b891257f85be8cd6de8cb17a419d9a612f5160792c6493",
-   "format": 1
-  },
-  {
-   "name": "tasks/kubernetes.yml",
-   "ftype": "file",
-   "chksum_type": "sha256",
-   "chksum_sha256": "88f7b62fda38946a302a2c58e52936b67cf664a748381fe3fa16e1df49f4909e",
-   "format": 1
-  },
-  {
-   "name": "tasks/main.yml",
-   "ftype": "file",
-   "chksum_type": "sha256",
-   "chksum_sha256": "f71ed3781b34f7beba7bb1dda26cbda5b1cc8fa0c66106323197f17f05fbb8d8",
-   "format": 1
-  },
-  {
-   "name": "requirements.txt",
-   "ftype": "file",
-   "chksum_type": "sha256",
-   "chksum_sha256": "31b5d321b293c05e6074f2e903d0a20d0331ef6ade28a104b414f3dc563a9195",
-   "format": 1
-  },
-  {
-   "name": "uv.lock",
-   "ftype": "file",
-   "chksum_type": "sha256",
-   "chksum_sha256": "a422dc0d3ab1409d6b609c4449637127f6e51ddbd0f9a43ee85c4dff6e61cfaa",
-   "format": 1
-  },
-  {
-   "name": "dist",
-   "ftype": "dir",
-   "chksum_type": null,
-   "chksum_sha256": null,
-   "format": 1
-  },
-  {
-   "name": "dist/tcharl_kube_certmanager-2.1.0.tar.gz",
-   "ftype": "file",
-   "chksum_type": "sha256",
-   "chksum_sha256": "d654077398a7585ecae9beb73151d105a718d45100ae6f67143227742fca4498",
-   "format": 1
-  },
-  {
-   "name": "dist/.gitignore",
-   "ftype": "file",
-   "chksum_type": "sha256",
-   "chksum_sha256": "684888c0ebb17f374298b65ee2807526c066094c701bcc7ebbe1c1095f494fc1",
-   "format": 1
-  },
-  {
-   "name": "dist/tcharl_kube_certmanager-2.1.0-py3-none-any.whl",
-   "ftype": "file",
-   "chksum_type": "sha256",
-   "chksum_sha256": "0666e2deb825a92b7c5bd27275f2fe4433bc7dd3b85fec580ad7bfa6de02b31e",
-   "format": 1
-  },
-  {
-   "name": "requirements-standalone.yml",
-   "ftype": "file",
-   "chksum_type": "sha256",
-   "chksum_sha256": "d23b981d3241ed8e3c1eac42c3968deca4d7785d0ae47aeb3f77a9fb104d8954",
-   "format": 1
-  },
-  {
-   "name": ".yamllint",
-   "ftype": "file",
-   "chksum_type": "sha256",
-   "chksum_sha256": "74036e56a3f0ad34fd82b662c16a351c629dd8872ce468b192a5d5ff6354b797",
-   "format": 1
-  },
-  {
-   "name": "pyproject.toml",
-   "ftype": "file",
-   "chksum_type": "sha256",
-   "chksum_sha256": "b0fe4ff462fa6fc2b8939ce3c09b6a3a0d23865d77db98ac01b360263541fbe5",
-   "format": 1
-  },
-  {
-   "name": "meta",
-   "ftype": "dir",
-   "chksum_type": null,
-   "chksum_sha256": null,
-   "format": 1
-  },
-  {
-   "name": "meta/__init__.py",
-   "ftype": "file",
-   "chksum_type": "sha256",
-   "chksum_sha256": "da67983fb94a369b7d762224848e31bd9c7ecb938022165fa907cff6ec159966",
-   "format": 1
-  },
-  {
-   "name": "meta/runtime.yml",
-   "ftype": "file",
-   "chksum_type": "sha256",
-   "chksum_sha256": "3b4bb57803a1730a2b100af1a059282895aef529156531e2f446563cd578591a",
-   "format": 1
-  },
-  {
-   "name": "meta/main.yml",
-   "ftype": "file",
-   "chksum_type": "sha256",
-   "chksum_sha256": "76178ced760385ae2031aa90f9249ba431170a1eb7afd1f03cb92cbdaeae7417",
-   "format": 1
-  },
-  {
-   "name": "requirements-monorepo.yml",
-   "ftype": "file",
-   "chksum_type": "sha256",
-   "chksum_sha256": "0c23e12b7ac71f4bb52d87dad45a51fecee08e698535ce505c39fa7522148e7d",
-   "format": 1
-  },
-  {
-   "name": "README.md",
-   "ftype": "file",
-   "chksum_type": "sha256",
-   "chksum_sha256": "98b5d519e9778253093736d1ae000053f4c6f671bca82f205a83292eec2afb60",
-   "format": 1
-  },
-  {
-   "name": "defaults",
-   "ftype": "dir",
-   "chksum_type": null,
-   "chksum_sha256": null,
-   "format": 1
-  },
-  {
-   "name": "defaults/main.yml",
-   "ftype": "file",
-   "chksum_type": "sha256",
-   "chksum_sha256": "7732b585fa9d302ac4766703cf5ef8561c3f81dfd1bee63a5140a65db315905c",
-   "format": 1
-  },
-  {
-   "name": ".ansible-lint",
-   "ftype": "file",
-   "chksum_type": "sha256",
-   "chksum_sha256": "97fbd278bf0b18817c04d5bb86e4402e12f17c33a0b8ffee87b9ad23b843e416",
-   "format": 1
-  },
-  {
-   "name": "requirements-dev.txt",
-   "ftype": "file",
-   "chksum_type": "sha256",
-   "chksum_sha256": "7775ca0c96008742a6b3ac90297a1f9b656f74bda0105e21c63cc082301d89a5",
-   "format": 1
-  },
-  {
-   "name": ".gitignore",
-   "ftype": "file",
-   "chksum_type": "sha256",
-   "chksum_sha256": "cf695d6fb6dc373e52bb182832b1120ead36f922ccc605a216904a7cfb09b91e",
+   "chksum_sha256": "2c38c529b6ea8ab8a55971a26bfd14a3796c15cd7328fe35e9e8a665a87b8cdc",
    "format": 1
   },
   {
@@ -253,21 +22,14 @@
    "format": 1
   },
   {
-   "name": ".ansible/.lock",
-   "ftype": "file",
-   "chksum_type": "sha256",
-   "chksum_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-   "format": 1
-  },
-  {
-   "name": ".ansible/roles",
+   "name": ".ansible/modules",
    "ftype": "dir",
    "chksum_type": null,
    "chksum_sha256": null,
    "format": 1
   },
   {
-   "name": ".ansible/modules",
+   "name": ".ansible/roles",
    "ftype": "dir",
    "chksum_type": null,
    "chksum_sha256": null,
@@ -295,199 +57,17 @@
    "format": 1
   },
   {
-   "name": ".github",
-   "ftype": "dir",
-   "chksum_type": null,
-   "chksum_sha256": null,
-   "format": 1
-  },
-  {
-   "name": ".github/workflows",
-   "ftype": "dir",
-   "chksum_type": null,
-   "chksum_sha256": null,
-   "format": 1
-  },
-  {
-   "name": ".github/workflows/molecule.yml",
+   "name": ".ansible/.lock",
    "ftype": "file",
    "chksum_type": "sha256",
-   "chksum_sha256": "3b5cc5e72c6b44957b20030f7bea70b4eee230a734fe653169f2291df1d7e1cf",
+   "chksum_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
    "format": 1
   },
   {
-   "name": ".github/workflows/release-galaxy.yml",
+   "name": "uv.lock",
    "ftype": "file",
    "chksum_type": "sha256",
-   "chksum_sha256": "a06dafc30453fd60edc6e32b54c0428a7b5a7e93be06ed8a88ecfc58d4d88248",
-   "format": 1
-  },
-  {
-   "name": ".github/workflows/release-drafter.yml",
-   "ftype": "file",
-   "chksum_type": "sha256",
-   "chksum_sha256": "fefae5069f72fb3daa3e273bff27734a33b82084e767dd1acf6cbc7363bb3264",
-   "format": 1
-  },
-  {
-   "name": ".github/release-drafter.yml",
-   "ftype": "file",
-   "chksum_type": "sha256",
-   "chksum_sha256": "a27568501ef18ccfe1b1b05f5bd293af101672e3db7728f1dbd8aab34995de4e",
-   "format": 1
-  },
-  {
-   "name": "tox.ini",
-   "ftype": "file",
-   "chksum_type": "sha256",
-   "chksum_sha256": "c5c946a97be7d0e405fdf16e58bbe3d241da18e4c4b0e12590d4eef057d9a59a",
-   "format": 1
-  },
-  {
-   "name": "files",
-   "ftype": "dir",
-   "chksum_type": null,
-   "chksum_sha256": null,
-   "format": 1
-  },
-  {
-   "name": "files/cert-manager-values.yml",
-   "ftype": "file",
-   "chksum_type": "sha256",
-   "chksum_sha256": "1533b45dc2f0f004e348d80d93bbd99386cbdf18c454fcc77ce04013246889dd",
-   "format": 1
-  },
-  {
-   "name": ".poetry",
-   "ftype": "dir",
-   "chksum_type": null,
-   "chksum_sha256": null,
-   "format": 1
-  },
-  {
-   "name": ".poetry/plugins",
-   "ftype": "dir",
-   "chksum_type": null,
-   "chksum_sha256": null,
-   "format": 1
-  },
-  {
-   "name": ".poetry/plugins/poetry_plugin_export",
-   "ftype": "dir",
-   "chksum_type": null,
-   "chksum_sha256": null,
-   "format": 1
-  },
-  {
-   "name": ".poetry/plugins/poetry_plugin_export/plugins.py",
-   "ftype": "file",
-   "chksum_type": "sha256",
-   "chksum_sha256": "55a47a2492d2d6a56606a3a59a3e0601aff2c157259ffe0d0b2fea82ec39566f",
-   "format": 1
-  },
-  {
-   "name": ".poetry/plugins/poetry_plugin_export/command.py",
-   "ftype": "file",
-   "chksum_type": "sha256",
-   "chksum_sha256": "7dd5cb9654974f6486a1a0ab876402209396c0b34c694f95fa8af770bb1b868f",
-   "format": 1
-  },
-  {
-   "name": ".poetry/plugins/poetry_plugin_export/exporter.py",
-   "ftype": "file",
-   "chksum_type": "sha256",
-   "chksum_sha256": "c6c902dca44f1af30c022227a4e69b01e7d7e724ee35116ef8afeae198392085",
-   "format": 1
-  },
-  {
-   "name": ".poetry/plugins/poetry_plugin_export/walker.py",
-   "ftype": "file",
-   "chksum_type": "sha256",
-   "chksum_sha256": "b4cc532b63aac7ee4cb3e049a97fe1acab25dd1ed98f0e4fba4af68b929dedfa",
-   "format": 1
-  },
-  {
-   "name": ".poetry/plugins/poetry_plugin_export/__init__.py",
-   "ftype": "file",
-   "chksum_type": "sha256",
-   "chksum_sha256": "79b2584cf41208516b4b478bf2619351654bb61e7fc57f781438dd4c13f017f7",
-   "format": 1
-  },
-  {
-   "name": ".poetry/plugins/poetry_plugin_export-1.10.0.dist-info",
-   "ftype": "dir",
-   "chksum_type": null,
-   "chksum_sha256": null,
-   "format": 1
-  },
-  {
-   "name": ".poetry/plugins/poetry_plugin_export-1.10.0.dist-info/RECORD",
-   "ftype": "file",
-   "chksum_type": "sha256",
-   "chksum_sha256": "97323a570be4be6f100dc06348f32537ae705e20a82df96eca976a4407905d52",
-   "format": 1
-  },
-  {
-   "name": ".poetry/plugins/poetry_plugin_export-1.10.0.dist-info/licenses",
-   "ftype": "dir",
-   "chksum_type": null,
-   "chksum_sha256": null,
-   "format": 1
-  },
-  {
-   "name": ".poetry/plugins/poetry_plugin_export-1.10.0.dist-info/licenses/LICENSE",
-   "ftype": "file",
-   "chksum_type": "sha256",
-   "chksum_sha256": "9f8ccc75d760535f8bcea629ab52727b7b8dbd8bd415bfca7e8cc84ba70f3a25",
-   "format": 1
-  },
-  {
-   "name": ".poetry/plugins/poetry_plugin_export-1.10.0.dist-info/WHEEL",
-   "ftype": "file",
-   "chksum_type": "sha256",
-   "chksum_sha256": "de7cbe6d98695eb53abd243550f1b7e05a31641a7795572f2b42e4814cfa54b9",
-   "format": 1
-  },
-  {
-   "name": ".poetry/plugins/poetry_plugin_export-1.10.0.dist-info/entry_points.txt",
-   "ftype": "file",
-   "chksum_type": "sha256",
-   "chksum_sha256": "3d23823a5a3f7aaabcfa57cb6b2beef61b8c48893c91e94146b343c622fa9f66",
-   "format": 1
-  },
-  {
-   "name": ".poetry/plugins/poetry_plugin_export-1.10.0.dist-info/INSTALLER",
-   "ftype": "file",
-   "chksum_type": "sha256",
-   "chksum_sha256": "46b74e3fd6e224ce9d2f6672ac30ba5d53046af4de915e68c967f5d3827efa08",
-   "format": 1
-  },
-  {
-   "name": ".poetry/plugins/poetry_plugin_export-1.10.0.dist-info/METADATA",
-   "ftype": "file",
-   "chksum_type": "sha256",
-   "chksum_sha256": "0fbc07f76c0859cf44de700229ce7cf35e91e7d820d32f046ba20670d8db7999",
-   "format": 1
-  },
-  {
-   "name": ".poetry/plugins/config.toml",
-   "ftype": "file",
-   "chksum_type": "sha256",
-   "chksum_sha256": "846742748697b8c0e70eeed88c6faa0abd1f21487b15d7635cb9d95628bf5b78",
-   "format": 1
-  },
-  {
-   "name": ".poetry/plugins/poetry.lock",
-   "ftype": "file",
-   "chksum_type": "sha256",
-   "chksum_sha256": "6cae8ec07164b6f847f4429fbcfba484c923df7fb276723dfbf5154429db2341",
-   "format": 1
-  },
-  {
-   "name": ".poetry/.gitignore",
-   "ftype": "file",
-   "chksum_type": "sha256",
-   "chksum_sha256": "684888c0ebb17f374298b65ee2807526c066094c701bcc7ebbe1c1095f494fc1",
+   "chksum_sha256": "a422dc0d3ab1409d6b609c4449637127f6e51ddbd0f9a43ee85c4dff6e61cfaa",
    "format": 1
   },
   {
@@ -495,6 +75,13 @@
    "ftype": "dir",
    "chksum_type": null,
    "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "templates/cert-manager-values.yml.j2",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "6c7d8ea27204d86f7cf9a4de45bbbaeb7e787b128576c313c7fbe8e8812dfc9c",
    "format": 1
   },
   {
@@ -512,94 +99,276 @@
    "format": 1
   },
   {
+   "name": ".github",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": ".github/release-drafter.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "a27568501ef18ccfe1b1b05f5bd293af101672e3db7728f1dbd8aab34995de4e",
+   "format": 1
+  },
+  {
+   "name": ".github/workflows",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": ".github/workflows/release-drafter.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "fefae5069f72fb3daa3e273bff27734a33b82084e767dd1acf6cbc7363bb3264",
+   "format": 1
+  },
+  {
+   "name": ".github/workflows/release-galaxy.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "a06dafc30453fd60edc6e32b54c0428a7b5a7e93be06ed8a88ecfc58d4d88248",
+   "format": 1
+  },
+  {
+   "name": ".github/workflows/molecule.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "3b5cc5e72c6b44957b20030f7bea70b4eee230a734fe653169f2291df1d7e1cf",
+   "format": 1
+  },
+  {
+   "name": ".gitignore",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "cf695d6fb6dc373e52bb182832b1120ead36f922ccc605a216904a7cfb09b91e",
+   "format": 1
+  },
+  {
+   "name": ".ansible-lint",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "97fbd278bf0b18817c04d5bb86e4402e12f17c33a0b8ffee87b9ad23b843e416",
+   "format": 1
+  },
+  {
+   "name": "vars",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "vars/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "0100736c43ba1bdec71f7b2032580cfba9f20c638fbafa2a9d26b9bf83749f5f",
+   "format": 1
+  },
+  {
+   "name": "tasks",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "tasks/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "f71ed3781b34f7beba7bb1dda26cbda5b1cc8fa0c66106323197f17f05fbb8d8",
+   "format": 1
+  },
+  {
+   "name": "tasks/ipa-facts.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "1f7e02961192bb81f4a42a05d08d971fb96b5fc69175a9a6ea81a0a1ac56f669",
+   "format": 1
+  },
+  {
+   "name": "tasks/assert.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "0c11bebe135c361eac4f6cf715cc992a6056a5c665b496e27374a0eadc58e254",
+   "format": 1
+  },
+  {
+   "name": "tasks/cert-manager.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "44e1677a1e65e589c730de75d950f8ea1a3242c4500d9dc1d249f0b29ab2c263",
+   "format": 1
+  },
+  {
+   "name": "tasks/tsig.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "a02d42fed079535d97b5f6559050c45f6d5945e7355bdfe845e29285db98d93a",
+   "format": 1
+  },
+  {
+   "name": "tasks/tsig-facts.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "284717691128f06c3a2e1093cc1a37a0d41ccf697c4a38cf51f47bcc8d878fa2",
+   "format": 1
+  },
+  {
+   "name": "tasks/idm.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "6e52112adc3d781378b891257f85be8cd6de8cb17a419d9a612f5160792c6493",
+   "format": 1
+  },
+  {
+   "name": "tasks/install-cmctl.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "f05941dc6ad4db37fd77aaaace606165444c729a187b1d9270d540273ce69650",
+   "format": 1
+  },
+  {
+   "name": "tasks/kubernetes.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "f270e7a1a53fd00fca8195067125a17d3bc138797b118ad33a8d366c6e8c25af",
+   "format": 1
+  },
+  {
+   "name": "README.md",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "98b5d519e9778253093736d1ae000053f4c6f671bca82f205a83292eec2afb60",
+   "format": 1
+  },
+  {
+   "name": "requirements-standalone.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "d23b981d3241ed8e3c1eac42c3968deca4d7785d0ae47aeb3f77a9fb104d8954",
+   "format": 1
+  },
+  {
+   "name": "requirements-dev.txt",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "7775ca0c96008742a6b3ac90297a1f9b656f74bda0105e21c63cc082301d89a5",
+   "format": 1
+  },
+  {
+   "name": "tox.ini",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "c5c946a97be7d0e405fdf16e58bbe3d241da18e4c4b0e12590d4eef057d9a59a",
+   "format": 1
+  },
+  {
+   "name": ".yamllint",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "74036e56a3f0ad34fd82b662c16a351c629dd8872ce468b192a5d5ff6354b797",
+   "format": 1
+  },
+  {
+   "name": "defaults",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "defaults/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "c5748c7984a101612119c419446d72c1c9abcda94a693f8cd84a07f41877c031",
+   "format": 1
+  },
+  {
+   "name": "skills",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "skills/system",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "skills/system/run-workflow",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "skills/system/run-workflow/SKILL.md",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "82ed7c2e93d79fd95a01188c78539b6987f4c2a2dfc49c3b8991bebbe8925bf8",
+   "format": 1
+  },
+  {
+   "name": "pyproject.toml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "b0fe4ff462fa6fc2b8939ce3c09b6a3a0d23865d77db98ac01b360263541fbe5",
+   "format": 1
+  },
+  {
+   "name": "meta",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "meta/runtime.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "3b4bb57803a1730a2b100af1a059282895aef529156531e2f446563cd578591a",
+   "format": 1
+  },
+  {
+   "name": "meta/__init__.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "da67983fb94a369b7d762224848e31bd9c7ecb938022165fa907cff6ec159966",
+   "format": 1
+  },
+  {
+   "name": "meta/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "76178ced760385ae2031aa90f9249ba431170a1eb7afd1f03cb92cbdaeae7417",
+   "format": 1
+  },
+  {
+   "name": "requirements-collections.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "318a141efa0e0953203db9c7df9730712f4d792ca5b7d2b033f3a56907339038",
+   "format": 1
+  },
+  {
+   "name": "requirements-monorepo.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "0c23e12b7ac71f4bb52d87dad45a51fecee08e698535ce505c39fa7522148e7d",
+   "format": 1
+  },
+  {
    "name": "molecule",
    "ftype": "dir",
    "chksum_type": null,
    "chksum_sha256": null,
-   "format": 1
-  },
-  {
-   "name": "molecule/default",
-   "ftype": "dir",
-   "chksum_type": null,
-   "chksum_sha256": null,
-   "format": 1
-  },
-  {
-   "name": "molecule/default/molecule.yml",
-   "ftype": "file",
-   "chksum_type": "sha256",
-   "chksum_sha256": "b38adaf09d360ef0a1a272a054be3513ba3a6355456d3bb8de076849da00d8da",
-   "format": 1
-  },
-  {
-   "name": "molecule/default/tests",
-   "ftype": "dir",
-   "chksum_type": null,
-   "chksum_sha256": null,
-   "format": 1
-  },
-  {
-   "name": "molecule/default/tests/conftest.py",
-   "ftype": "file",
-   "chksum_type": "sha256",
-   "chksum_sha256": "a59f1d8e598a56d793b449fd8b70cf57e2bb5eb2509eae2a3430c3e83913b0b7",
-   "format": 1
-  },
-  {
-   "name": "molecule/default/tests/test_master.py",
-   "ftype": "file",
-   "chksum_type": "sha256",
-   "chksum_sha256": "cbde7b820e12177e6dfae85a1e09acd8a162c942729e36235f88577e389f29e0",
-   "format": 1
-  },
-  {
-   "name": "molecule/default/converge.yml",
-   "ftype": "file",
-   "chksum_type": "sha256",
-   "chksum_sha256": "0e43a62b89e1ac2a69d1f3b7a8944209cc8147fe8f5147426ddcc996c2629b73",
-   "format": 1
-  },
-  {
-   "name": "molecule/default/prepare.yml",
-   "ftype": "file",
-   "chksum_type": "sha256",
-   "chksum_sha256": "f45f34fe01850cb6685666a531059936a053738579178717a31bb7be25e27e4e",
-   "format": 1
-  },
-  {
-   "name": "molecule/parallels",
-   "ftype": "dir",
-   "chksum_type": null,
-   "chksum_sha256": null,
-   "format": 1
-  },
-  {
-   "name": "molecule/parallels/molecule.yml",
-   "ftype": "file",
-   "chksum_type": "sha256",
-   "chksum_sha256": "7d6a8bcc5b391e34dabe8f9c0d7733f2068e3bdf21eb3eef53aca7403e5c35d6",
-   "format": 1
-  },
-  {
-   "name": "molecule/parallels/tests",
-   "ftype": "dir",
-   "chksum_type": null,
-   "chksum_sha256": null,
-   "format": 1
-  },
-  {
-   "name": "molecule/parallels/converge.yml",
-   "ftype": "file",
-   "chksum_type": "sha256",
-   "chksum_sha256": "c59634432db49a5f4f8e0171630dd7bda7ca1962c1b2406dcb05afe1e476c136",
-   "format": 1
-  },
-  {
-   "name": "molecule/parallels/prepare.yml",
-   "ftype": "file",
-   "chksum_type": "sha256",
-   "chksum_sha256": "118818703f9113ad2a655f594f8deb3eee213efbdc79855e87731326e261b157",
    "format": 1
   },
   {
@@ -610,13 +379,6 @@
    "format": 1
   },
   {
-   "name": "molecule/kvm/molecule.yml",
-   "ftype": "file",
-   "chksum_type": "sha256",
-   "chksum_sha256": "8dc2d375e1b3c9405cbef40d70428ab127c139a5f7f5fa71fce4e9c16c47ac10",
-   "format": 1
-  },
-  {
    "name": "molecule/kvm/tests",
    "ftype": "dir",
    "chksum_type": null,
@@ -624,31 +386,129 @@
    "format": 1
   },
   {
-   "name": "molecule/kvm/converge.yml",
-   "ftype": "file",
-   "chksum_type": "sha256",
-   "chksum_sha256": "05340bd40f5c0f58214deccba0b379ca344b9c48d9caef5715207891c23870ae",
-   "format": 1
-  },
-  {
    "name": "molecule/kvm/prepare.yml",
    "ftype": "file",
    "chksum_type": "sha256",
-   "chksum_sha256": "d080e7edcfbcc7f62206e418e357d3c44864fe31a5578c318257ddb8dbaed8c1",
+   "chksum_sha256": "96bf7beeca0ae86ebbc7aa0ac6c77e4c58b75e6d7a7a7c8239fd485eeab0586c",
+   "format": 1
+  },
+  {
+   "name": "molecule/kvm/converge.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "6d593488915762f29ce37ed038f2779d8cc3430e894d037adb8081b11fa97cd8",
+   "format": 1
+  },
+  {
+   "name": "molecule/kvm/molecule.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "10bd144d998074ae9723539dc3f562e998b096d2b23906c0067bde326b69bbd8",
+   "format": 1
+  },
+  {
+   "name": "molecule/default",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "molecule/default/tests",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "molecule/default/tests/test_master.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "cbde7b820e12177e6dfae85a1e09acd8a162c942729e36235f88577e389f29e0",
+   "format": 1
+  },
+  {
+   "name": "molecule/default/tests/conftest.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "a59f1d8e598a56d793b449fd8b70cf57e2bb5eb2509eae2a3430c3e83913b0b7",
+   "format": 1
+  },
+  {
+   "name": "molecule/default/prepare.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "f45f34fe01850cb6685666a531059936a053738579178717a31bb7be25e27e4e",
+   "format": 1
+  },
+  {
+   "name": "molecule/default/converge.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "0e43a62b89e1ac2a69d1f3b7a8944209cc8147fe8f5147426ddcc996c2629b73",
+   "format": 1
+  },
+  {
+   "name": "molecule/default/molecule.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "a3d4c0a2fe5e3c86af41c09101a1dc3df38fc74b74569b50b4d5de37910b74df",
+   "format": 1
+  },
+  {
+   "name": "molecule/parallels",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "molecule/parallels/tests",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "molecule/parallels/prepare.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "118818703f9113ad2a655f594f8deb3eee213efbdc79855e87731326e261b157",
+   "format": 1
+  },
+  {
+   "name": "molecule/parallels/converge.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "c59634432db49a5f4f8e0171630dd7bda7ca1962c1b2406dcb05afe1e476c136",
+   "format": 1
+  },
+  {
+   "name": "molecule/parallels/molecule.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "7d6a8bcc5b391e34dabe8f9c0d7733f2068e3bdf21eb3eef53aca7403e5c35d6",
+   "format": 1
+  },
+  {
+   "name": "LICENSE.md",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "d2e3cfac3557306d0855cca3b7c80405e484a6c6d27426dcc68683917a4110f5",
+   "format": 1
+  },
+  {
+   "name": "requirements.txt",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "31b5d321b293c05e6074f2e903d0a20d0331ef6ade28a104b414f3dc563a9195",
    "format": 1
   },
   {
    "name": ".travis.yml",
    "ftype": "file",
    "chksum_type": "sha256",
-   "chksum_sha256": "6ceef09aed6e932d99a73e94b6af875bfcd4cb63bb578ef8e1ce1b16eeab1270",
-   "format": 1
-  },
-  {
-   "name": "requirements-uv.txt",
-   "ftype": "file",
-   "chksum_type": "sha256",
-   "chksum_sha256": "2c38c529b6ea8ab8a55971a26bfd14a3796c15cd7328fe35e9e8a665a87b8cdc",
+   "chksum_sha256": "f3b8c2b527b350c6ece60d3dbc324e4424bc23f80e43db69dd562c3016ff7f2f",
    "format": 1
   }
  ],
