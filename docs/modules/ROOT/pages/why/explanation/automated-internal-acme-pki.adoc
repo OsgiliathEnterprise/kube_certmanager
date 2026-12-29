@@ -1,0 +1,12 @@
+= Automated Internal ACME PKI via DNS-01
+:description: Why Osgiliath wires Kubernetes cert-manager to FreeIPA's Dogtag ACME CA using RFC2136 TSIG DNS-01 challenges instead of self-signed Issuers or public ACME.
+:keywords: freeipa acme dns-01 rationale, internal kubernetes pki, cert-manager rfc2136 tsig
+
+[.lead]
+Self-hosted Kubernetes clusters need automated X.509 certificates for internal `istio-ingressgateway` endpoints and in-cluster HTTPS workloads without exposing internal namespaces to public HTTP-01 probes or scattering untrusted self-signed CAs across workstations and proxies.
+
+== Why FreeIPA ACME + DNS-01 Instead of Self-Signed Issuers?
+
+* **Unified fleet trust root:** Every enrolled machine — including `master`, `node*`, and the `rpi3` reverse proxy (xref:reverse-proxy::index.adoc[Let's Encrypt Reverse Proxy]) — already trusts the FreeIPA realm CA (`/etc/ipa/ca.crt`). Certificates issued by `ClusterIssuer/ipa` chain directly to that root, so upstream TLS verification works out of the box.
+* **Air-gapped from public ingress:** RFC2136 dynamic DNS updates (`_acme-challenge.<service>.<company_domain>`) authenticate directly to FreeIPA's BIND server using an `acme-update` HMAC-SHA512 TSIG key, avoiding public Let's Encrypt rate limits and keeping internal DNS topologies private.
+* **Standard Kubernetes ergonomics:** Application developers consume standard `cert-manager.io/v1` `Certificate` manifests and `Secret` mounts identical to cloud-hosted clusters, while `cert-manager` handles renewal automatically ahead of expiry.

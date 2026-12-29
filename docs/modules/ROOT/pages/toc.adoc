@@ -1,0 +1,18 @@
+= Table of Contents — FreeIPA ACME cert-manager
+:description: Complete Diataxis index for the tcharl.kube_certmanager Antora documentation fragment.
+
+[.lead]
+Browse all documentation articles for `tcharl.kube_certmanager` organized by **Why**, **What**, and **How**.
+
+== Why — Value & Rationale
+
+* **Explanation:** xref:why/explanation/automated-internal-acme-pki.adoc[Automated Internal ACME PKI via DNS-01]
+
+== What — Architecture
+
+* **Explanation:** xref:what/explanation/rfc2136-tsig-clusterissuer-architecture.adoc[RFC2136 TSIG & ClusterIssuer Architecture]
+
+== How — Operations & Reference
+
+* **How-To Guide:** xref:how/how-to/issue-certificates-certmanager-user.adoc[Issue Internal TLS Certificates with cert-manager]
+* **Reference:** xref:how/reference/role-variables.adoc[Role Variables Reference]

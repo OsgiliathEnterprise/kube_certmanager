@@ -1,0 +1,18 @@
+= Role Variables Reference (`tcharl.kube_certmanager`)
+:description: Default configuration variables for tcharl.kube_certmanager extracted from defaults/main.yml.
+:keywords: tcharl.kube_certmanager variables, cert_manager_chart_version, cmtcl_version, ca-bundle
+
+[.lead]
+Top-level default variables defined in `ansible/roles/tcharl.kube_certmanager/defaults/main.yml`, alongside `company_domain`, `kube_masters_group`, and `idm_group` inherited from inventory `group_vars`.
+
+// BEGIN AUTO-GENERATED: variables:tcharl.kube_certmanager -- do not edit between markers
+[cols="2,2,3",options="header"]
+|===
+|Variable |Default |Comment
+
+|`kube_firewall_zone` |`'internal'` |-
+|`cert_manager_chart_version` |`'v1.20.5'` |-
+|`cmtcl_version` |`'v2.6.2'` |-
+|`kube_certmanager_system_crt_bundle_location` |`'/etc/pki/ca-trust/extracted/pem/tls-ca-bundle.pem'` |-
+|===
+// END AUTO-GENERATED

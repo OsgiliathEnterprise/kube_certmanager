@@ -1,0 +1,15 @@
+= RFC2136 TSIG & ClusterIssuer Architecture
+:description: How tcharl.kube_certmanager deploys cert-manager, mounts the FreeIPA CA bundle, provisions BIND TSIG keys on ipaservers, and registers ClusterIssuer/ipa.
+:keywords: cert-manager ca-bundle configmap, ipa-ext.conf acme-update tsig, clusterissuer ipa architecture
+
+[.lead]
+During `osgiliath-configure.yml`, the `configure certmanager` play runs `tcharl.kube_certmanager` across `kube_master` and `ipaservers` so DNS-01 TSIG credentials can be minted on the FreeIPA server and imported directly into Kubernetes.
+
+image::architecture.svg[tcharl.kube_certmanager cross-host provisioning architecture]
+
+== Cross-Host Provisioning Pipeline
+
+* **CLI & Helm deployment (`kube_master`):** Installs the `cmctl` binary (`cmtcl_version`), registers the `jetstack` Helm repository, creates the `cert-manager` namespace, and deploys `jetstack/cert-manager` (`cert_manager_chart_version`) with CRDs enabled and the webhook listening on `hostNetwork: true` (`securePort: 10260`).
+* **FreeIPA CA trust injection (`kube_master`):** Packages the host's extracted system CA bundle (`kube_certmanager_system_crt_bundle_location`, which already includes the FreeIPA root CA installed by `tcharl.ansible_securehost`) into `ConfigMap/ca-bundle` in `cert-manager` and mounts it into the controller pods so ACME calls to `https://ipa-ca.<company_domain>/acme/directory` verify cleanly.
+* **Idempotent TSIG key generation (`ipaservers`):** Checks `/etc/named/ipa-ext.conf` for `key "acme-update"`; if absent, generates an `hmac-sha512` TSIG key via `tsig-keygen -a hmac-sha512 acme-update` and appends it to `ipa-ext.conf`.
+* **Secret & `ClusterIssuer/ipa` registration (`kube_master`):** Imports the shared TSIG secret into `cert-manager` as `Secret/ipa-tsig-secret` (`tsig-secret-key`), verifies API readiness via `cmctl check api`, and applies `ClusterIssuer/ipa` scoped to `dnsZones: [company_domain]` targeting the FreeIPA server's IP over RFC2136.

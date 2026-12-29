@@ -1,0 +1,40 @@
+= FreeIPA ACME cert-manager (`tcharl.kube_certmanager`)
+:description: Automated internal Kubernetes TLS certificate issuance and renewal backed by FreeIPA ACME and RFC2136 HMAC-SHA512 TSIG DNS-01 challenges.
+:keywords: cert-manager freeipa acme, kubernetes clusterissuer ipa, rfc2136 tsig dns01, cmctl check api, tcharl.kube_certmanager
+
+[.lead]
+include::partial$pitch.adoc[]
+
+== Why — Value & Lifecycle Position
+
+* **Privately trusted internal TLS without public exposure:** Internal services (`*.<company_domain>`, e.g. `*.internal.osgiliath.net`) obtain genuine FreeIPA-signed certificates via DNS-01 without opening inbound HTTP-01 ports to the public internet.
+* **Runs after Helm (`2.9` → `2.10`) and before the Istio mesh (`2.11`):** Deploys `cert-manager` via Helm right after `tcharl.ansible_orchestration_cli` so `ClusterIssuer/ipa` is ready before `tcharl.servicemesh` workloads request `istio-ingressgateway` TLS secrets.
+* Rationale: xref:why/explanation/automated-internal-acme-pki.adoc[Automated Internal ACME PKI via DNS-01].
+
+== What — Illustrated Architecture
+
+image::architecture.svg[tcharl.kube_certmanager FreeIPA ACME DNS-01 pipeline]
+
+`tcharl.kube_certmanager` coordinates across `kube_master` and `ipaservers`: it provisions an `acme-update` TSIG key in FreeIPA's BIND configuration, mounts the host's FreeIPA-trusted CA bundle into `cert-manager`, installs `cmctl`, and registers `ClusterIssuer/ipa`. See xref:what/explanation/rfc2136-tsig-clusterissuer-architecture.adoc[RFC2136 TSIG & ClusterIssuer Architecture].
+
+== How — Quick Usage & Configuration
+
+[source,yaml]
+----
+apiVersion: cert-manager.io/v1
+kind: Certificate
+metadata:
+  name: myservice-tls
+  namespace: istio-system
+spec:
+  secretName: myservice-tls
+  issuerRef:
+    name: ipa
+    kind: ClusterIssuer
+  dnsNames:
+    - myservice.internal.osgiliath.net
+----
+
+* Step-by-step recipe: xref:how/how-to/issue-certificates-certmanager-user.adoc[Issue internal TLS certificates with cert-manager]
+* Variables: xref:how/reference/role-variables.adoc[Role variables reference]
+* Full index: xref:toc.adoc[Fragment Table of Contents]

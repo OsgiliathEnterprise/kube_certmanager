@@ -1,0 +1,11 @@
+name: kube-certmanager
+title: FreeIPA ACME cert-manager
+version: ~
+nav:
+  - modules/ROOT/nav.adoc
+asciidoc:
+  attributes:
+    page-story-phase: configure
+    page-story-order: '29'
+    page-story-step: '2.10'
+    page-role-name: tcharl.kube_certmanager

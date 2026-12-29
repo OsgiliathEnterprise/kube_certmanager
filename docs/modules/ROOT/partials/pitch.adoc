@@ -1,0 +1,1 @@
+**Bridges Kubernetes `cert-manager` to FreeIPA's internal ACME CA over RFC2136 HMAC-SHA512 TSIG DNS-01 challenges (`tcharl.kube_certmanager`)** across `kube_master` and `ipaservers` — giving every internal workload and Istio gateway automated, privately trusted X.509 certificate issuance and renewal via `ClusterIssuer/ipa`.
