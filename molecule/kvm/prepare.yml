@@ -9,7 +9,7 @@
       become: true
 - name: Prepare IDM
   hosts:
-    - idm.osgiliath.test
+    - ipaservers
   roles:
     - role: tcharl.freeipa_server
   vars:
@@ -18,13 +18,13 @@
     skip_nameserver_assert: True
     preferred_nic: "ens6"
     idm_preferred_nic: "ens6"
-    company_domain: osgiliath.test
+    company_domain: "{{ lookup('env', 'MOLECULE_DOMAIN') | default('certmgr.test', true) }}"
     company_realm_password: '123ADMin'
     company_ad_password: '123ADmPass'
 - name: Prepare IPA clients
   hosts:
-    - master.osgiliath.test
-    - node1.osgiliath.test
+    - kube_master
+    - kube_node
   roles:
     - role: tcharl.ansible_securehost
   vars:
@@ -34,7 +34,7 @@
     skip_nameserver_assert: True
     preferred_nic: "ens6"
     idm_preferred_nic: "ens6"
-    company_domain: osgiliath.test
+    company_domain: "{{ lookup('env', 'MOLECULE_DOMAIN') | default('certmgr.test', true) }}"
     company_realm_password: '123ADMin'
     company_ad_password: '123ADmPass'
 - name: Prepare IPA clients
@@ -49,14 +49,14 @@
     skip_nameserver_assert: True
     preferred_nic: "ens6"
     idm_preferred_nic: "ens6"
-    company_domain: osgiliath.test
+    company_domain: "{{ lookup('env', 'MOLECULE_DOMAIN') | default('certmgr.test', true) }}"
     company_realm_password: '123ADMin'
     company_ad_password: '123ADmPass'
 
 - name: configure containerization prereq # Execute master and nodes at the same time: one fact is created by the master and reused by nodes
   hosts: # use this order: master should be created before node
-    - master.osgiliath.test
-    - node1.osgiliath.test
+    - kube_master
+    - kube_node
   roles:
     - role: geerlingguy.containerd
     - role: geerlingguy.swap
@@ -66,8 +66,8 @@
 
 - name: Prepare Kubernetes
   hosts:
-    - master.osgiliath.test
-    - node1.osgiliath.test
+    - kube_master
+    - kube_node
   roles:
     - role: tcharl.ansible_orchestration
   vars:
@@ -75,7 +75,7 @@
     secure_logs: False
     skip_hostname_assert: True
     skip_nameserver_assert: True
-    company_domain: osgiliath.test
+    company_domain: "{{ lookup('env', 'MOLECULE_DOMAIN') | default('certmgr.test', true) }}"
     preferred_nic: "ens6"
     idm_preferred_nic: "ens6"
     master_preferred_nic: "ens6"
@@ -85,7 +85,7 @@
 
 - name: Install kube cli
   hosts:
-    - master.osgiliath.test
+    - kube_master
   roles:
     - role: tcharl.ansible_orchestration_cli
   vars:
@@ -96,6 +96,6 @@
     preferred_nic: "ens6"
     idm_preferred_nic: "ens6"
     master_preferred_nic: "ens6"
-    company_domain: osgiliath.test
+    company_domain: "{{ lookup('env', 'MOLECULE_DOMAIN') | default('certmgr.test', true) }}"
     company_realm_password: '123ADMin'
     company_ad_password: '123ADmPass'

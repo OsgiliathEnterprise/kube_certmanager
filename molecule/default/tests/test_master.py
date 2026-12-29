@@ -1,5 +1,9 @@
 """Role testing files using testinfra."""
-testinfra_hosts = ["master.osgiliath.test"]
+import testinfra.utils.ansible_runner
+import os
+testinfra_hosts = testinfra.utils.ansible_runner.AnsibleRunner(
+    os.environ["MOLECULE_INVENTORY_FILE"]
+).get_hosts("kube_master")
 
 
 def test_cert_manager_pods_running(host):
@@ -29,6 +33,7 @@ def test_cert_manager_pods_running(host):
 #    with host.sudo():
 #        cmd = host.run(command)
 #        assert int(cmd.stdout) > 0
+
 
 def test_certmanager_config_cabundle(host):
     command = r"""

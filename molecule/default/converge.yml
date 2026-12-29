@@ -13,7 +13,7 @@
     kube_firewall_zone: 'internal'
     master_preferred_nic: "ens5"
     preferred_nic: "ens5"
-    company_domain: osgiliath.test
+    company_domain: "{{ lookup('env', 'MOLECULE_DOMAIN') | default('certmgr.test', true) }}"
     company_realm_password: '123ADMin'
     company_ad_password: '123ADmPass'
   roles:
